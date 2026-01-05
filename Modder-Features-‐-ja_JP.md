@@ -21,3 +21,4 @@ Kenshiは、リンクしたskeletonファイルのアニメーションを同名
 ### サブskeletonの追加順序
 animation filesをmod Indexの降順にクイックソートして追加します。mod Indexは、バニラデータを含めたロードオーダーの順で0,1,2...が設定されます。例えば5番目に読み込まれたModが作成したANIMATION_FILEのmod Indexは5です。
 
+「Project -Ultimate Anim Patch-」形式のパッチModは、全て同じmod indexになります。サブskeletonのアニメーションをオーバーライドするModがこの形式のパッチに含まれると動作不良を引き起こします。
