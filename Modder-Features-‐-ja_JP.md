@@ -85,6 +85,13 @@ LIMB_REPLACEMENTのracesとraces execludeで装備可能な種族を制限でき
 
 武器とクロスボウはいずれ対応予定です。(インベントリのセットアップ関数を再実装する必要があるので、時間がかかると思います)
 
+## 拡張機能: 体格制限
+RACEの以下の設定項目で種族・性別ごとに設定できます。未設定の場合は、グローバル設定を使います。
+* bulk max female
+* bulk min female
+* bulk max male
+* bulk min male
+
 ## 拡張機能: 待機ポーズ
 外見がランダムなNPCの待機ポーズがRACEのidle stancesから抽選できます。val0は相対的な確率です。
 
