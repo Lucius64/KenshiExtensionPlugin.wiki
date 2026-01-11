@@ -72,3 +72,6 @@ The idle stances of FACTION override the val0 of idle stances of RACE.
 
 ## Extension: Aim Animation
 You can change the aim animation by setting the aim anim of CROSSBOW.
+
+## Extension: Animal Armor
+The added slot is ATTACH_BODY. You can set initial equipment using the same method as for humans.
