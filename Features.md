@@ -82,3 +82,80 @@ Change the maximum injury location for non-robots from absolute values to percen
 
 ## Fix the blood when spawning
 Fixed an issue where characters would spawn with their health not fully recovered.
+
+## Change the order of armor damage reduction
+Change the damage reduction order to prioritize armor with high cut resistance efficiency, resolving the issue where certain equipment combinations caused increased damage from cuts.
+
+Refer to the damage calculation example below to see how this changes.
+
+**Armors**
+* Cut resistance efficiency: 60%, Cut resistance: 80%
+* Cut resistance efficiency: 90%, Cut resistance: 50%
+
+**Damage**
+* Cutting 100 damage to stomach
+
+**Before**
+* Total Cut Resistance = 0.8 + (1 - 0.8) * 0.5 = 0.9
+* Total Stun Rate = 0.8 * 0.4 + (1 - 0.8) * 0.5 * 0.1 = 0.33
+* Cutting damage = 100 * (1 - 0.9) = 10
+* Stun = 100 * 0.9 * 0.33 = 29.7
+
+**After**
+* Total Cut Resistance = 0.5 + (1 - 0.5) * 0.8 = 0.9
+* Total Stun Rate = 0.5 * 0.1 + (1 - 0.5) * 0.8 * 0.4 = 0.21
+* Cutting damage = 100 * (1 - 0.9) = 10
+* Stun = 100 * 0.9 * 0.21 = 18.9
+
+## Fix global damage multiplier for Crossbow
+Fixed an issue where the “global damage multiplier” significantly affected crossbows.
+
+## Fix item becoming stolen goods from player bug
+Fixed an issue where taking items out of a backpack placed on the ground would half their sale price.
+
+## Fix housemates inventory refresh
+Fixed an issue where items and money in buildings occupied by multiple units (such as the bar in Waystation) would not refresh.
+
+For save data already affected by this bug, loading the building and then saving and reloading will fix it.
+
+## Enable Navigation Mesh cache
+Fixed an issue where .hkt files were not saved to the save data or temporary area (such as _current1).
+Applying this fix reduces zone load times and prevents falling through walls on load.
+
+If you have the Kenshi CTD fix patch installed, which implements a similar fix, this feature will be automatically disabled.
+
+## Fix town override
+Fixed an issue where certain settings would revert to their original values when reloading the city after its state changed.
+
+Also, since raids cannot be initiated when all towns owned by a faction are in a dead state, towns will be set to alive state during override.
+
+## Fix display for distant towns
+
+## Enable duplicate research on building improvements
+
+## Fix crossbow locker
+
+## Enable raid events from factions not displayed in the list
+
+## Sort idle stances
+
+## Extension: Character Dismissal
+
+## Extension: Item Furnace
+
+## Extension: Race Equipment Limits
+
+## Extension: Scythe Path
+
+## Extension: Bulk Limits
+
+## Extension: Idle Stance
+
+## Extension: Animation SkillType
+
+## Extension: Aim Animation
+
+## Player portrait capacity cap
+
+## Save reputation points
+
