@@ -186,7 +186,7 @@ Increases the maximum number of player portraits to 1024.
 This feature complements RE_Kenshi “Max. faction size”. It is recommended to use the default setting until necessary.
 
 ## Save reputation points
-Saves reputation points to the save data.
+Saves reputation points to the save data. Check “Import Relations” to import it.
 
 ## Fix calculation of athletics effect
 Fixed an issue where equipping headgear, armor, or shirts would disable the backpack bonus.
