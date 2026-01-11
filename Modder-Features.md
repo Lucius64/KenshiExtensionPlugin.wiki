@@ -28,19 +28,47 @@ The following settings will be overridden normally:
   * Other type = 1250
 
 ## Fix blueprint texture
-The material of the ITEM set as the blueprint item in RESEARCH will be assigned to the mesh in the blueprint.
+The material of ITEM set as the blueprint item of RESEARCH will be assigned to the mesh in the blueprint.
 
 ## Enable player involvement
+Player involvement to work correctly.
 
+If "player involvement" is True, the imprisonment or death condition will only occur if the player is involved in the world state conditions.
 
 ## Extension: Character Dismissal
+The assigned faction is the “ex player faction” of CONSTANTS. It prioritizes entries below the list; if undefined, it defaults to Tech Hunter. Also, if a non-existent faction or a player’s faction is set, it becomes No-Faction.
 
 ## Extension: Item Furnace
+Setting the BUILDING_FUNCTIONALITY flags to 1 will apply the following settings to the furnace inventory:
+
+### Adjusting Inventory Size and Stack Count
+* stackable bonus minimum (Default is 10)
+* stackable bonus mult (Default is 1)
+* storage size height (Default is 7)
+* storage size width (Default is 12)
+
+### Limit storage items
+Like standard storage containers, you can restrict stored items using limit inventory or itemtype limit.
+
+### Change the base item for production volume
+In the furnace ingredients of BUILDING_FUNCTIONALITY, you can change the base item for production quantity to something other than iron.
 
 ## Extension: Race Equipment Limits
+You can limit the races that can equip items using LIMB_REPLACEMENT races and races exclude.
+
+Weapons and crossbows will be supported eventually. (This will take time since we need to reimplement the inventory setup function.)
 
 ## Extension: Bulk Limits
+You can adjust the range for each race and gender in the following RACE data fields. If not set, the global settings will be used.
+* bulk max female
+* bulk min female
+* bulk max male
+* bulk min male
 
 ## Extension: Idle Stance
+The idle stances of randomly generated NPCs can be selected from the idle stances of RACE. val0 is relative probability.
+
+The idle stances of FACTION override the val0 of idle stances of RACE.
 
 ## Extension: Aim Animation
+You can change the aim animation by setting the aim anim of CROSSBOW.
