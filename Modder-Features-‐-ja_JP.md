@@ -100,5 +100,8 @@ FACTIONのidle stancesはRACEのidle stancesのval0を上書きします。
 ## 拡張機能: エイムアニメーション
 エイムアニメーションをCROSSBOWのaim animのアニメーションに変更できます。
 
+## 名声値を保存
+ダイアログのDA_AFFECT_REPUTATIONで増減させた名声値がゲームの再起動で初期化されないようになり、条件DC_RELATIONSを永続化できます。
+
 ## 拡張機能: 動物の防具
 追加されたスロットはATTACH_BODYです。人間と同様の設定方法で初期装備を指定できます。
