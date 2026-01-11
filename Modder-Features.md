@@ -73,5 +73,8 @@ The idle stances of FACTION override the val0 of idle stances of RACE.
 ## Extension: Aim Animation
 You can change the aim animation by setting the aim anim of CROSSBOW.
 
+## Save reputation points
+The reputation value increased or decreased by the DA_AFFECT_REPUTATION dialog will no longer be initialized when the game is restarted, allowing the DC_RELATIONS condition to be persisted.
+
 ## Extension: Animal Armor
 The added slot is ATTACH_BODY. You can set initial equipment using the same method as for humans.
