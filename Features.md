@@ -130,32 +130,60 @@ Fixed an issue where certain settings would revert to their original values when
 Also, since raids cannot be initiated when all towns owned by a faction are in a dead state, towns will be set to alive state during override.
 
 ## Fix display for distant towns
+Fixed an issue where towns loaded during loading sometimes failed to switch to the distant mesh.
 
 ## Enable duplicate research on building improvements
+Resolves the issue where only one building improvement research could be applied.
+
+Vanilla sets the crossbow turret's power to either 1.05x or 1.1x each time you save and load, but applying this fix will set it to 1.155x.
 
 ## Fix crossbow locker
+Resolves the issue where the crossbow locker restriction was not functioning.
+
+Since many players are likely exploiting the lack of restrictions, the default setting is now disabled.
 
 ## Enable raid events from factions not displayed in the list
+Raids from factions not displayed in the faction menu, such as Fogmen and Fishmen, will be activated.
+
+Since this affects the difficulty of base building, it is disabled by default.
 
 ## Sort idle stances
+Sorts idle stances by mod load order and dictionary order of names.
 
 ## Extension: Character Dismissal
+Enables modding of changing the faction belonging to dismissed characters.
 
 ## Extension: Item Furnace
+Enables modding of the Item Furnace's inventory size and the types of items it can store.
 
 ## Extension: Race Equipment Limits
+Enables modding of race-specific prosthetic limbs.
 
 ## Extension: Scythe Path
+Enables using Steam Workshop mods that contain .phs files without moving them to kenshi/mods.
+
+This feature supports mods created before RE_Kenshi file rebinding functionality was introduced.
 
 ## Extension: Bulk Limits
+You can set limits on physical changes.
+
+You can set the maximum and minimum skill values for each gender. Setting both to 20 will lock the character at standard size.
 
 ## Extension: Idle Stance
+Enables modding to randomize the idle stances of randomly generated NPCs.
 
 ## Extension: Animation SkillType
+Enables modding for animations using SKILL_TURRET.
+
+Also enables WeaponCategory 22 and 23 for animals.
 
 ## Extension: Aim Animation
+Enables modding to set custom aiming animations for crossbows.
 
 ## Player portrait capacity cap
+Increases the maximum number of player portraits to 1024.
+
+This feature complements RE_Kenshi “Max. faction size”. It is recommended to use the default setting until necessary.
 
 ## Save reputation points
-
+Saves reputation points to the save data.
