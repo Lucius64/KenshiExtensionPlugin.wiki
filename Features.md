@@ -187,3 +187,9 @@ This feature complements RE_Kenshi “Max. faction size”. It is recommended to
 
 ## Save reputation points
 Saves reputation points to the save data.
+
+## Fix calculation of athletics effect
+Fixed an issue where equipping headgear, armor, or shirts would disable the backpack bonus.
+
+## Extension: Animal Armor
+Add armour slots to animals.
