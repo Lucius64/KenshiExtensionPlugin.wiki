@@ -99,3 +99,6 @@ FACTIONのidle stancesはRACEのidle stancesのval0を上書きします。
 
 ## 拡張機能: エイムアニメーション
 エイムアニメーションをCROSSBOWのaim animのアニメーションに変更できます。
+
+## 拡張機能: 動物の防具
+追加されたスロットはATTACH_BODYです。人間と同様の設定方法で初期装備を指定できます。
