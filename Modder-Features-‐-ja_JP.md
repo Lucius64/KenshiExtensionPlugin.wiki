@@ -40,15 +40,15 @@ unique replacement spawnから出現するキャラクターもユニークチ�
 * type (村や廃墟等の設定)
 * town radius mult (範囲の乗数) (*1)
 
-*1 type自体が街の範囲に影響するため、town radius multもオーバーライドの対象に追加しています。
-* TOWN_TOWN = 2500
-* TOWN_VILLAGE = 937.5
-* TOWN_RUINS = 875
-* TOWN_POI = 437.5
-* TOWN_NEST_MARKER = 0
-* TOWN_NULL = 0
-* TOWN_NEST = 625 (town radius multは無効)
-* その他 = 1250
+  *1 type自体が街の範囲に影響するため、town radius multもオーバーライドの対象に追加しています。
+  * TOWN_TOWN = 2500
+  * TOWN_VILLAGE = 937.5
+  * TOWN_RUINS = 875
+  * TOWN_POI = 437.5
+  * TOWN_NEST_MARKER = 0
+  * TOWN_NULL = 0
+  * TOWN_NEST = 625 (town radius multは無効)
+  * その他 = 1250
 
 ### 街名のオーバーライド
 town name overrideをTrueにすると名前が変化します。
@@ -59,7 +59,7 @@ RESEARCHのblueprint itemに設定したITEMのmaterialが設計図のメッシ�
 ## プレイヤーの関与を有効化
 player involvementが正常に機能します。
 
-player involvementがをTrueにすると、生存以外の条件(NPC isが1以外またはNPC is NOTが1)はプレイヤーが関与した場合のみ、world stateの条件が成立します。
+player involvementをTrueにすると、生存以外の条件(NPC isが1以外またはNPC is NOTが1)はプレイヤーが関与した場合のみ、world stateの条件が成立します。
 
 ## キャラクター解雇
 所属先はCONSTANTSの"ex player faction"で設定します。リストの下を優先し、未定義の場合は、テックハンターです。また、存在しない勢力またはプレイヤーの勢力を設定した場合は無所属になります。
