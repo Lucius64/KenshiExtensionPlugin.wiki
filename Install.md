@@ -26,6 +26,20 @@ Installation is complete simply by subscribing.
 ### For Nexus Mods or GitHub
 
 1. Extract the downloaded ZIP file.
+
+   The folders and files are as follows:
+   <pre>
+   KenshiExtensionPlugin
+   ├── plugin
+   │   ├── locale
+   │   └── KenshiExtensionPlugin.dll
+   ├── _KenshiExtensionPlugin.img
+   ├── _KenshiExtensionPlugin.info
+   ├── fcs.def
+   ├── KenshiExtensionPlugin.mod
+   └── RE_Kenshi.json
+   </pre>
+
 1. Open mods folder located in the Kenshi installation directory using File Explorer or similar software.
 1. Place the extracted KenshiExtensionPlugin folder into the mods folder.
 
