@@ -33,7 +33,7 @@ Installation is complete simply by subscribing.
 
 ## Launch Kenshi
 
-As described in the RE_Kenshi documentation, please launch it from RE_Kenshi.exe. When executed as expected, the Kenshi version will be 1.0.65.
+Please launch it from RE_Kenshi.exe. When executed as expected, the Kenshi version will be 1.0.65.
 
 Just like any other Kenshi mod, locate the KenshiExtensionPlugin in the Mods tab and check the box.
 
