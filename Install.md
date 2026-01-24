@@ -46,7 +46,8 @@ If you have Kenshi Extension Plugin version 0.8 or earlier installed, you must u
 Uninstall using the following steps
 1. [Disable Plugin_KenshiExtension](#disable-plugin_kenshiextension)
 1. [Delete Plugin_KenshiExtension folder](#delete-plugin_kenshiextension-folder)
-1. Install RE_Kenshi and Kenshi Extension Plugin
+
+Once the uninstallation is complete, please install RE_Kenshi and Kenshi Extension Plugin by referring to the steps above.
 
 ## Disable Plugin_KenshiExtension
 
