@@ -1,6 +1,6 @@
 Welcome to the KenshiExtensionPlugin wiki!
 
 * [[How to install|Install]]
-* [[Bug fixes descriptions|Bug Fixes]]
-* [[Feature descriptions|Features]]
-* [[Modder Feature descriptions|Modder Features]]
+* [[Bug fixes|Bug Fixes]]
+* [[Feature|Features]]
+* [[Modder Feature|Modder Features]]
