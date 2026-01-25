@@ -1,8 +1,7 @@
-# How to install
-
 If you are upgrading from Kenshi Extension Plugin version 0.8 or earlier, follow these steps.
 - [How to upgrade](#how-to-upgrade)
 
+# How to install
 
 Install using the following steps:
 1. [Install RE_Kenshi](#install-re_kenshi)
