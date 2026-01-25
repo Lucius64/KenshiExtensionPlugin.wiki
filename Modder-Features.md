@@ -109,4 +109,4 @@ You can set the following stat modifiers for MATERIAL_SPECS_WEAPON.
 
 - combat weight mod
 
-  Required Strength multiplier calculated based on 40x Blunt Damage. Values below 0 are invalid.
+  Required Strength multiplier (calculated as Blunt Damage * 40). Values below 0 are invalid.
