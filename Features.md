@@ -83,7 +83,7 @@ Add the following features at this time.
   In this case, the production list order follows the same rules as armor and items.
 
 ## Extension: Weapon
-Add the following stats modifiers to weapon models.
+Add the following weapon stats modifiers to weapon models.
 
 - Cutting Damage
 - Blunt Damage

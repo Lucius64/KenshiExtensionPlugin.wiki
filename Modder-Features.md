@@ -85,7 +85,7 @@ Setting the weapon types of BUILDING_FUNCTIONALITY restricts the weapons that ca
 Setting the limit weapon models of BUILDING_FUNCTIONALITY to True restricts the model for critical success to the weapon crafts model.
 
 ## Extension: Weapon
-You can set the following stat modifiers for MATERIAL_SPECS_WEAPON.
+You can set the following weapon stats modifiers for MATERIAL_SPECS_WEAPON.
 
 - cut damage mod
 
