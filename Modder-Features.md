@@ -39,7 +39,7 @@ If "player involvement" is True, the imprisonment or death condition will only o
 The assigned faction is the “ex player faction” of CONSTANTS. It prioritizes entries below the list; if undefined, it defaults to Tech Hunter. Also, if a non-existent faction or a player’s faction is set, it becomes No-Faction.
 
 ## Extension: Item Furnace
-Setting the BUILDING_FUNCTIONALITY flags to 1 will apply the following settings to the furnace inventory:
+Setting the flags of BUILDING_FUNCTIONALITY to 1 will apply the following settings to the furnace inventory:
 
 ### Adjusting Inventory Size and Stack Count
 * stackable bonus minimum (Default is 10)
@@ -78,3 +78,35 @@ The reputation value increased or decreased by the DA_AFFECT_REPUTATION dialog w
 
 ## Extension: Animal Armor
 The added slot is ATTACH_BODY. You can set initial equipment using the same method as for humans.
+
+## Extension: Crafting item
+Setting the weapon types of BUILDING_FUNCTIONALITY restricts the weapons that can be crafted. Setting the custom model of WEAPON to True makes specifying weapon types of BUILDING_FUNCTIONALITY required.
+
+Setting the limit weapon models of BUILDING_FUNCTIONALITY to True restricts the model for critical success to the weapon crafts model.
+
+## Extension: Weapon
+You can set the following stat modifiers for MATERIAL_SPECS_WEAPON.
+
+- cut damage mod
+
+  Cutting damage multiplier. Values below 0 are invalid.
+
+- blunt damage mod
+
+  Blunt damage multiplier. Values below 0 are invalid.
+
+- bleed damage mod
+
+  Bleed multiplier. Values below 0 are invalid.
+
+- indoors mod
+
+  Added to the indoors bonus.
+
+- length mod
+
+  Weapon length multiplier. Values below 0 are invalid.
+
+- combat weight mod
+
+  Required Strength multiplier calculated based on 40x Blunt Damage. Values below 0 are invalid.

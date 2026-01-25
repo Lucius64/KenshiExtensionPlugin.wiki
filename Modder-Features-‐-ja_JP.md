@@ -108,10 +108,9 @@ FACTIONのidle stancesはRACEのidle stancesのval0を上書きします。
 追加されたスロットはATTACH_BODYです。人間と同様の設定方法で初期装備を指定できます。
 
 ## 拡張機能: アイテム製作
-
 BUILDING_FUNCTIONALITYのweapon typesで製造可能な武器を制限できます。WEAPONのcustom modelをTrueにするとBUILDING_FUNCTIONALITYのweapon typesの指定が必須になります。
 
-BUILDING_FUNCTIONALITYのlimit weapon modelsで大成功時のモデルをweapon craftsのモデルに制限できます。
+BUILDING_FUNCTIONALITYのlimit weapon modelsをTrueにすると大成功時のモデルをweapon craftsのモデルに制限できます。
 
 ## 拡張機能: 武器
 MATERIAL_SPECS_WEAPONに以下の補正を設定できます。

@@ -89,7 +89,7 @@ Add the following stats modifiers to weapon models.
 - Blunt Damage
 - Bleeding
 - Indoors Bonus
-- Weapon Reach
+- Weapon Length
 - Required Strength
 
 ## Extension: Dialogue
