@@ -10,3 +10,4 @@
 - [[機能|Features-‐-ja_JP]]
 - [[Mooder機能|Modder-Features-‐-ja_JP]]
 - [[トラブルシューティング|Troubleshooting-‐-ja_JP]]
+- [[バグレポート|Bug-report-‐-ja_JP]]

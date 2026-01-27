@@ -39,7 +39,19 @@ Installation is complete simply by subscribing.
    └── RE_Kenshi.json
    </pre>
 
-1. Open mods folder located in the Kenshi installation directory using File Explorer or similar software.
+1. Open mods folder located in the Kenshi installation folder using File Explorer or similar software.
+
+   #### How to locate the installation folder
+
+   - GOG
+   
+     ![](./images/KEP_show_install_folder_gog.png)
+
+   - Steam
+
+     ![](./images/KEP_show_install_folder_steam1.png)
+     ![](./images/KEP_show_install_folder_steam2.png)
+
 1. Place the extracted KenshiExtensionPlugin folder into the mods folder.
 
    ![](./images/KEP_install1.png)
@@ -65,6 +77,8 @@ Once the uninstallation is complete, please install RE_Kenshi and Kenshi Extensi
 ## Disable Plugin_KenshiExtension
 
 1. Open Plugins_x64.cfg file located in the Kenshi installation folder using an application such as Notepad.
+
+   [How to locate the installation folder is here.](#how-to-locate-the-installation-folder)
 
    ![](./images/KEP_upgrade1.png)
    ![](./images/KEP_upgrade2.png)

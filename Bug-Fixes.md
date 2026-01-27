@@ -2,6 +2,40 @@
 
 Description of the bug fix feature.
 
+## TOC
+
+- [Fix NPC faces](#fix-npc-faces)
+- [Fix hair display in the character editor](#fix-hair-display-in-the-character-editor)
+- [Fix portrait](#fix-portrait)
+- [Fix animation override](#fix-animation-override)
+- [Fix spawning of unique characters](#fix-spawning-of-unique-characters)
+- [Fix unloading of unique characters](#fix-unloading-of-unique-characters)
+- [Fix importing of unique prisoners](#fix-importing-of-unique-prisoners)
+- [Fix the unique leader for the Town Raid event](#fix-the-unique-leader-for-the-town-raid-event)
+- [Fix melee combat XP](#fix-melee-combat-xp)
+- [Fix lockpicking XP](#fix-lockpicking-xp)
+- [Fix unarmed damage bonus](#fix-unarmed-damage-bonus)
+- [Fix stat name display](#fix-stat-name-display)
+- [Fix the prosthetic leg movement animation](#fix-the-prosthetic-leg-movement-animation)
+- [Fix pet recovery speed](#fix-pet-recovery-speed)
+- [Fix order of HP bar](#fix-order-of-hp-bar)
+- [Fix the injury calculation](#fix-the-injury-calculation)
+- [Fix the blood when spawning](#fix-the-blood-when-spawning)
+- [Fix global damage multiplier for Crossbow](#fix-global-damage-multiplier-for-crossbow)
+- [Fix item becoming stolen goods from player bug](#fix-item-becoming-stolen-goods-from-player-bug)
+- [Fix housemates inventory refresh](#fix-housemates-inventory-refresh)
+- [Fix blueprint texture](#fix-blueprint-texture)
+- [Enable player involvement](#enable-player-involvement)
+- [Enable Navigation Mesh cache](#enable-navigation-mesh-cache)
+- [Fix town override](#fix-town-override)
+- [Fix display for distant towns](#fix-display-for-distant-towns)
+- [Enable duplicate research on building improvements](#enable-duplicate-research-on-building-improvements)
+- [Fix crossbow locker](#fix-crossbow-locker)
+- [Fix calculation of athletics effect](#fix-calculation-of-athletics-effect)
+- [Fix research and crafting queue sizes](#fix-research-and-crafting-queue-sizes)
+- [Enable crash prevention](#enable-crash-prevention)
+
+
 ## Fix NPC faces
 Fixed the following three issues related to NPC faces:
 * NPCs with different appearances set display the same facial features
