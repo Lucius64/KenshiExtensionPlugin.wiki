@@ -1,5 +1,3 @@
-# FAQ
-
 ## ロードオーダーはどうすればいいですか？
 
 現時点ではロードオーダーの指定はありません。
@@ -16,18 +14,15 @@
 
    `KenshiExtensionPlugin.dll`と同じフォルダにある`kep_settings.json`を削除してゲームを起動するとデフォルト設定になります。
 
-   フォルダは以下の通りです。
+   インストール方法によってフォルダの場所が異なります。
 
-   - Steamワークショップ
+   - Steamワークショップ経由でインストールした場合
 
      `(SteamLibrary folder)\steamapps\workshop\content\233860\3638161797\plugin`
 
-   - その他
+   - マニュアルでインストールした場合
 
      `Kenshi\mods\KenshiExtensionPlugin\plugin`
-
-
-# トラブルシューティング
 
 ## RE_Kenshi.exeでゲームを起動するとSteam dllエラーが発生してワークショップのModが使えない
 
