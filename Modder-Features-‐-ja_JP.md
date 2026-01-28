@@ -44,7 +44,7 @@ animation filesをmod Indexの降順にクイックソートして追加しま�
 - `type` (村や廃墟等の設定)
 - `town radius mult` (範囲の乗数) (*1)
 
-  *1 `type`自体が街の範囲に影響するため、`TOWN`の`town radius mult`もオーバーライドの対象に追加しています。
+  *1 `type`が街の範囲に影響するため、`TOWN`の`town radius mult`もオーバーライドの対象に追加しています。
   - `TOWN_TOWN` = 2500
   - `TOWN_VILLAGE` = 937.5
   - `TOWN_RUINS` = 875
@@ -66,11 +66,15 @@ animation filesをmod Indexの降順にクイックソートして追加しま�
 
 `WORLD_EVENT_STATE`の`player involvement`が正常に機能します。
 
-`WORLD_EVENT_STATE`の`player involvement`をTrueにすると、生存以外の条件(`NPC is`が1以外または`NPC is NOT`が1)はプレイヤーが関与した場合のみ、`world state`の条件が成立します。
+> [!NOTE]
+> `WORLD_EVENT_STATE`の`player involvement`をTrueにすると、生存以外の条件(`NPC is`が1以外または`NPC is NOT`が1)はプレイヤーが関与した場合のみ、`world state`の条件が成立します。
 
 ## キャラクター解雇
 
-所属先は`CONSTANTS`の`ex player faction`で設定します。リストの下を優先し、未定義の場合は、テックハンターです。また、存在しない勢力またはプレイヤーの勢力を設定した場合は無所属になります。
+所属先は`CONSTANTS`の`ex player faction`で設定します。リストの下を優先し、未定義の場合は、テックハンターです。
+
+> [!WARNING]
+> 存在しない勢力またはプレイヤーの勢力を設定した場合は無所属になります。
 
 ## 拡張機能: アイテム炉
 
@@ -96,7 +100,8 @@ animation filesをmod Indexの降順にクイックソートして追加しま�
 
 `LIMB_REPLACEMENT`の`races`と`races execlude`で装備可能な種族を制限できます。
 
-武器とクロスボウはいずれ対応予定です。(インベントリのセットアップ関数を再実装する必要があるので、時間がかかると思います)
+> [!NOTE]
+> 武器とクロスボウはいずれ対応予定です。(インベントリのセットアップ関数を再実装する必要があるので、時間がかかると思います)
 
 ## 拡張機能: 体格制限
 
@@ -123,6 +128,11 @@ animation filesをmod Indexの降順にクイックソートして追加しま�
 ## 拡張機能: 動物の防具
 
 追加されたスロットは`ATTACH_BODY`です。人間と同様の設定方法で初期装備を指定できます。
+
+> [!NOTE]
+> `Kenshi_InventoryAnimalWindow.layout`で以下のウィジェットを調整できます。
+> - `lbArmor`
+> - `armour`
 
 ## 拡張機能: アイテム製作
 
