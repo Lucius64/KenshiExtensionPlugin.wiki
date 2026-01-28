@@ -1,3 +1,32 @@
+# FAQ
+
+## ロードオーダーはどうすればいいですか？
+
+現時点ではロードオーダーの指定はありません。
+
+## この機能を追加できますか？
+
+ものによります。追加されたらラッキー程度に考えた方がいいです。
+
+## RE_Kenshiの設定ボタンがプラグインのタブに移動しました
+
+仕様です。RE_Kenshiは設定ボタンを最後尾のタブに配置します。
+
+## 設定をデフォルトに戻したいです
+
+   `KenshiExtensionPlugin.dll`と同じフォルダにある`kep_settings.json`を削除してゲームを起動するとデフォルト設定になります。
+
+   フォルダは以下の通りです。
+
+   - Steamワークショップ
+
+     `(SteamLibrary folder)\steamapps\workshop\content\233860\3638161797\plugin`
+
+   - その他
+
+     `Kenshi\mods\KenshiExtensionPlugin\plugin`
+
+
 # トラブルシューティング
 
 ## RE_Kenshi.exeでゲームを起動するとSteam dllエラーが発生してワークショップのModが使えない

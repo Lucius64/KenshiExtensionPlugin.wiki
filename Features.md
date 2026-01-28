@@ -1,5 +1,27 @@
 # Features
 
+Description of the feature.
+
+## TOC
+
+- [Change the order of armor damage reduction](#change-the-order-of-armor-damage-reduction)
+- [Enable raid events from factions not displayed in the list](#enable-raid-events-from-factions-not-displayed-in-the-list)
+- [Sort idle stances](#sort-idle-stances)
+- [Extension: Character Dismissal](#extension-character-dismissal)
+- [Extension: Item Furnace](#extension-item-furnace)
+- [Extension: Race Equipment Limits](#extension-race-equipment-limits)
+- [Extension: Scythe Path](#extension-scythe-path)
+- [Extension: Bulk Limits](#extension-bulk-limits)
+- [Extension: Idle Stance](#extension-idle-stance)
+- [Extension: Animation SkillType](#extension-animation-skilltype)
+- [Extension: Aim Animation](#extension-aim-animation)
+- [Player portrait capacity cap](#player-portrait-capacity-cap)
+- [Save reputation points](#save-reputation-points)
+- [Extension: Animal Armor](#extension-animal-armor)
+- [Extension: Crafting item](#extension-crafting-item)
+- [Extension: Weapon](#extension-weapon)
+- [Extension: Dialogue](#extension-dialogue)
+
 
 ## Change the order of armor damage reduction
 Change the damage reduction order to prioritize armor with high cut resistance efficiency, resolving the issue where certain equipment combinations caused increased damage from cuts.
