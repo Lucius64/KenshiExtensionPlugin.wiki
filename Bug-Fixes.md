@@ -40,14 +40,14 @@ Description of the bug fix feature.
 Fixed the following three issues related to NPC faces:
 * NPCs with different appearances set display the same facial features
 * “num morph” does not function as a face pattern, and all values become 0
-* Shek's “shaved” setting does not work, causing horns to appear long
+* Shek's `shaved` setting does not work, causing horns to appear long
 
 ## Fix hair display in the character editor
 Fixed an issue where hair would be hidden in the character editor window when equipping headgear that doesn't hide hair.
 
 ## Fix portrait
 Fixed the following two issues related to portraits.:
-* The values for “Neck position” and “Shoulder set” are swapped, causing incorrect posture rendering
+* The values for `Neck position` and `Shoulder set` are swapped, causing incorrect posture rendering
 * The idle stance added or overridden in the mod's custom skeleton file isn't applied to the portrait
 
 ## Fix animation override
@@ -68,6 +68,9 @@ Fixed the following two issues:
 
 ## Fix importing of unique prisoners
 Fixed an issue where unique prisoners would not appear when importing via “Import Dead NPC” while they were already spawned.
+
+> [!IMPORTANT]
+> This function requires a unique prisoner to be in their spawn location. It won't work on save data where the unique prisoner has been disappeared.
 
 ## Fix the unique leader for the Town Raid event
 Fixed the following two issues:
@@ -93,10 +96,10 @@ Fixed the following issue or counterintuitive behavior related to melee combat X
 * When blocking is successful, Race bonus or penalty is multiplied by your own stats in “Stronger Opponent Logic” instead of the XP
 
 ## Fix lockpicking XP
-The “exp gain multiplier” affects to lockpicking XP.
+The `exp gain multiplier` affects to lockpicking XP.
 
 ## Fix unarmed damage bonus
-The “Unarmed Damage Bonus” applies to Martial Arts.
+The `Unarmed Damage Bonus` applies to Martial Arts.
 
 ## Fix stat name display
 Fixed an issue where the race bonuses and used skills in the Character Editor window didn't display polearms.
@@ -143,7 +146,8 @@ For details, see the Modder feature.
 Fixed an issue where .hkt files were not saved to the save data or temporary area (such as _current1).
 Applying this fix reduces zone load times and prevents falling through walls on load.
 
-If you have the Kenshi CTD fix patch installed, which implements a similar fix, this feature will be automatically disabled.
+> [!NOTE]
+> If you have the Kenshi CTD fix patch installed, which implements a similar fix, this feature will be automatically disabled.
 
 ## Fix town override
 Fixed an issue where certain settings would revert to their original values when reloading the city after its state changed.
@@ -161,7 +165,8 @@ Vanilla sets the crossbow turret's power to either 1.05x or 1.1x each time you s
 ## Fix crossbow locker
 Resolves the issue where the crossbow locker restriction was not functioning.
 
-Since many players are likely exploiting the lack of restrictions, the default setting is now disabled.
+> [!NOTE]
+> Since many players are likely exploiting the lack of restrictions, the default setting is now disabled.
 
 ## Fix calculation of athletics effect
 Fixed an issue where equipping headgear, armor, or shirts would disable the backpack bonus.
@@ -173,6 +178,9 @@ The queue height will now vary based on the window's vertical height, not the fo
 - FHD (1920x1080): 28px
 - WQHD (2560x1440): 37px
 - 4K (3840x2160): 56px
+
+> [!NOTE]
+> It is disabled by default. It is recommended to enable it for environments with a 4K monitor or a font size less than 4.
 
 ## Enable crash prevention
 Currently prevents the following crashes:

@@ -138,7 +138,7 @@ animation filesをmod Indexの降順にクイックソートして追加しま�
 
 `BUILDING_FUNCTIONALITY`の`weapon types`で製造可能な武器を制限できます。`WEAPON`の`custom model`をTrueにすると`BUILDING_FUNCTIONALITY`の`weapon types`の指定が必須になります。
 
-`BUILDING_FUNCTIONALITY`の`limit weapon models`をTrueにすると大成功時のモデルを`weapon crafts`のモデルに制限できます。
+`BUILDING_FUNCTIONALITY`の`limit weapon models`をTrueにすると大成功時のモデルを`BUILDING_FUNCTIONALITY`の`weapon crafts`のモデルに制限できます。
 
 ## 拡張機能: 武器
 

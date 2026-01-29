@@ -29,28 +29,29 @@ Change the damage reduction order to prioritize armor with high cut resistance e
 Refer to the damage calculation example below to see how this changes.
 
 **Armors**
-* Cut resistance efficiency: 60%, Cut resistance: 80%
-* Cut resistance efficiency: 90%, Cut resistance: 50%
+- Cut resistance efficiency: 60%, Cut resistance: 80%
+- Cut resistance efficiency: 90%, Cut resistance: 50%
 
 **Damage**
-* Cutting 100 damage to stomach
+- Cutting 100 damage to stomach
 
 **Before**
-* Total Cut Resistance = 0.8 + (1 - 0.8) * 0.5 = 0.9
-* Total Stun Rate = 0.8 * 0.4 + (1 - 0.8) * 0.5 * 0.1 = 0.33
-* Cutting damage = 100 * (1 - 0.9) = 10
-* Stun = 100 * 0.9 * 0.33 = 29.7
+- `Total Cut Resistance = 0.8 + (1 - 0.8) * 0.5 = 0.9`
+- `Total Stun Rate = 0.8 * 0.4 + (1 - 0.8) * 0.5 * 0.1 = 0.33`
+- `Cutting damage = 100 * (1 - 0.9) = 10`
+- `Stun = 100 * 0.9 * 0.33 = 29.7`
 
 **After**
-* Total Cut Resistance = 0.5 + (1 - 0.5) * 0.8 = 0.9
-* Total Stun Rate = 0.5 * 0.1 + (1 - 0.5) * 0.8 * 0.4 = 0.21
-* Cutting damage = 100 * (1 - 0.9) = 10
-* Stun = 100 * 0.9 * 0.21 = 18.9
+- `Total Cut Resistance = 0.5 + (1 - 0.5) * 0.8 = 0.9`
+- `Total Stun Rate = 0.5 * 0.1 + (1 - 0.5) * 0.8 * 0.4 = 0.21`
+- `Cutting damage = 100 * (1 - 0.9) = 10`
+- `Stun = 100 * 0.9 * 0.21 = 18.9`
 
 ## Enable raid events from factions not displayed in the list
 Raids from factions not displayed in the faction menu, such as Fogmen and Fishmen, will be activated.
 
-Since this affects the difficulty of base building, it is disabled by default.
+> [!NOTE]
+> Since this affects the difficulty of base building, it is disabled by default.
 
 ## Sort idle stances
 Sorts idle stances by mod load order and dictionary order of names.
@@ -67,7 +68,8 @@ Enables modding of race-specific prosthetic limbs.
 ## Extension: Scythe Path
 Enables using Steam Workshop mods that contain .phs files without moving them to kenshi/mods.
 
-This feature supports mods created before RE_Kenshi file rebinding functionality was introduced.
+> [!NOTE]
+> This feature supports mods created before RE_Kenshi file rebinding functionality was introduced.
 
 ## Extension: Bulk Limits
 You can set limits on physical changes.
@@ -78,7 +80,7 @@ You can set the maximum and minimum skill values for each gender. Setting both t
 Enables modding to randomize the idle stances of randomly generated NPCs.
 
 ## Extension: Animation SkillType
-Enables modding for animations using SKILL_TURRET.
+Enables modding for animations using `SKILL_TURRET`.
 
 Also enables WeaponCategory 22 and 23 for animals.
 
@@ -88,10 +90,14 @@ Enables modding to set custom aiming animations for crossbows.
 ## Player portrait capacity cap
 Increases the maximum number of player portraits to 1024.
 
-This feature complements RE_Kenshi “Max. faction size”. It is recommended to use the default setting until necessary.
+> [!NOTE]
+> This feature complements RE_Kenshi `Max. faction size`. It is recommended to use the default setting until necessary.
 
 ## Save reputation points
-Saves reputation points to the save data. Check “Import Relations” to import it.
+Saves reputation points to the save data.
+
+> [!NOTE]
+> Check “Import Relations” to import it.
 
 ## Extension: Animal Armor
 Add armour slots to animals.
