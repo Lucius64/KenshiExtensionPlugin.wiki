@@ -89,6 +89,6 @@ Once the uninstallation is complete, please install RE_Kenshi and Kenshi Extensi
 
 ## Delete Plugin_KenshiExtension folder
 
-Delete Plugin_KenshiExtension folder located in the Kenshi installation directory.
+Delete Plugin_KenshiExtension folder located in the Kenshi installation folder.
 
 ![](./images/KEP_upgrade4.png)
