@@ -174,7 +174,7 @@ Fixed an issue where equipping headgear, armor, or shirts would disable the back
 ## Fix research and crafting queue sizes
 Fixed an issue where the queue became smaller starting from version 1.0.60.
 
-The queue height will now vary based on the window's vertical height, not the font size.
+The queue height will now vary based on the screen height, not the font size.
 - FHD (1920x1080): 28px
 - WQHD (2560x1440): 37px
 - 4K (3840x2160): 56px
