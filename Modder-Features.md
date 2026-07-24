@@ -128,7 +128,7 @@ You can adjust the crafting time for armor using `craft time mult`.
 Setting `weight override` to True overrides the armor's weight with `weight kg`.
 
 ## Race Limiter Expansion
-You can limit the races that can equip items using `races` and `races exclude` of `LIMB_REPLACEMENT` and `WEAPON`, `CROSSBOW`.
+You can limit the races that can equip items using `races` and `races exclude` of `LIMB_REPLACEMENT`, `WEAPON` and `CROSSBOW`.
 Additionally, you can configure race groups using `race groups include` and `race groups exclude`.
 
 ## Item Furnace Expansion
