@@ -6,21 +6,27 @@ Description of the feature.
 
 - [Change the order of armor damage reduction](#change-the-order-of-armor-damage-reduction)
 - [Enable raid events from factions not displayed in the list](#enable-raid-events-from-factions-not-displayed-in-the-list)
-- [Sort idle stances](#sort-idle-stances)
-- [Extension: Character Dismissal](#extension-character-dismissal)
-- [Extension: Item Furnace](#extension-item-furnace)
-- [Extension: Race Equipment Limits](#extension-race-equipment-limits)
-- [Extension: Scythe Path](#extension-scythe-path)
-- [Extension: Bulk Limits](#extension-bulk-limits)
-- [Extension: Idle Stance](#extension-idle-stance)
-- [Extension: Animation SkillType](#extension-animation-skilltype)
-- [Extension: Aim Animation](#extension-aim-animation)
-- [Player portrait capacity cap](#player-portrait-capacity-cap)
 - [Save reputation points](#save-reputation-points)
-- [Extension: Animal Armor](#extension-animal-armor)
-- [Extension: Crafting item](#extension-crafting-item)
-- [Extension: Weapon](#extension-weapon)
-- [Extension: Dialogue](#extension-dialogue)
+- [Importing negative money](#importing-negative-money)
+- [Fix the Scythe path](#fix-the-scythe-path)
+- [Player portrait capacity cap](#player-portrait-capacity-cap)
+- [Fix NPC money](#fix-npc-money)
+- [Inventory Item Expansion](#inventory-item-expansion)
+- [Change the faction of a dismissed character](#change-the-faction-of-a-dismissed-character)
+- [Animal Dialogue Package](#animal-dialogue-package)
+- [Limit bulk](#limit-bulk)
+- [Animal Armor Slots](#animal-armor-slots)
+- [Show crossbow and prosthetics crafters](#show-crossbow-and-prosthetics-crafters)
+- [Sort Armor Coverage](#sort-armor-coverage)
+- [Weapon Model Expansion](#weapon-model-expansion)
+- [Armor Expansion](#armor-expansion)
+- [Race Limiter Expansion](#race-limiter-expansion)
+- [Item Furnace Expansion](#item-furnace-expansion)
+- [Item Crafting Expansion](#item-crafting-expansion)
+- [Sort idle stances](#sort-idle-stances)
+- [Idle stances of Races and Factions](#idle-stances-of-races-and-factions)
+- [Animation Expansion](#animation-expansion)
+- [Word Swap Expansion](#word-swap-expansion)
 
 
 ## Change the order of armor damage reduction
@@ -53,39 +59,20 @@ Raids from factions not displayed in the faction menu, such as Fogmen and Fishme
 > [!NOTE]
 > Since this affects the difficulty of base building, it is disabled by default.
 
-## Sort idle stances
-Sorts idle stances by mod load order and dictionary order of names.
+## Save reputation points
+Saves reputation points to the save data.
 
-## Extension: Character Dismissal
-Enables modding of changing the faction belonging to dismissed characters.
+> [!NOTE]
+> Check “Import Relations” to import it.
 
-## Extension: Item Furnace
-Enables modding of the Item Furnace's inventory size and the types of items it can store.
+## Importing negative money
+Enables the import of negative money.
 
-## Extension: Race Equipment Limits
-Enables modding of race-specific prosthetic limbs.
-
-## Extension: Scythe Path
+## Fix the Scythe path
 Enables using Steam Workshop mods that contain .phs files without moving them to kenshi/mods.
 
 > [!NOTE]
 > This feature supports mods created before RE_Kenshi file rebinding functionality was introduced.
-
-## Extension: Bulk Limits
-You can set limits on physical changes.
-
-You can set the maximum and minimum skill values for each gender. Setting both to 20 will lock the character at standard size.
-
-## Extension: Idle Stance
-Enables modding to randomize the idle stances of randomly generated NPCs.
-
-## Extension: Animation SkillType
-Enables modding for animations using `SKILL_TURRET`.
-
-Also enables WeaponCategory 22 and 23 for animals.
-
-## Extension: Aim Animation
-Enables modding to set custom aiming animations for crossbows.
 
 ## Player portrait capacity cap
 Increases the maximum number of player portraits to 1024.
@@ -93,34 +80,90 @@ Increases the maximum number of player portraits to 1024.
 > [!NOTE]
 > This feature complements RE_Kenshi `Max. faction size`. It is recommended to use the default setting until necessary.
 
-## Save reputation points
-Saves reputation points to the save data.
+## Fix NPC money
+Prevents non-merchant units that include animals from spawning with 0 cats.
 
-> [!NOTE]
-> Check “Import Relations” to import it.
+## Inventory Item Expansion
+Provides features to add settings related to character inventory items.
 
-## Extension: Animal Armor
+## Change the faction of a dismissed character
+Enables modding of changing the faction belonging to dismissed characters.
+
+## Animal Dialogue Package
+Provides features to set individual dialog packages for each animal.
+
+## Limit bulk
+You can set limits on physical changes.
+
+You can set the maximum and minimum skill values for each gender. Setting both to 20 will lock the character at standard size.
+
+## Animal Armor Slots
 Add armour slots to animals.
 
-## Extension: Crafting item
-Add the following features at this time.
+## Show crossbow and prosthetics crafters
+Displays the crafter's information in the tooltips for crossbows and prosthetics.
 
-- Sort the weapon production list by mod load order and StringID dictionary order
-- Forge capable of crafting only specific weapons
+## Sort Armor Coverage
+Sort armor coverage by body part type.
 
-  In this case, the production list order follows the same rules as armor and items.
-
-## Extension: Weapon
+## Weapon Model Expansion
 Add the following weapon stats modifiers to weapon models.
 
 - Cutting Damage
 - Blunt Damage
+- Pierce Damage
+- Race Damage
 - Bleeding
 - Indoors Bonus
 - Weapon Length
 - Required Strength
+- Armour Penetration
 
-## Extension: Dialogue
+## Armor Expansion
+Provides features to add settings such as crafting time multipliers to armor.
+
+## Race Limiter Expansion
+Enables modding of race-specific prosthetic limbs.
+
+## Item Furnace Expansion
+Enables modding of the Item Furnace's inventory size and the types of items it can store.
+
+## Item Crafting Expansion
 Add the following features at this time.
 
-- Animal dialogue package
+- Sort the production list by name dictionary order
+- Forge capable of crafting only specific weapons
+
+## Sort idle stances
+Sorts idle stances by mod load order and dictionary order of names.
+
+## Idle stances of Races and Factions
+Enables modding to randomize the idle stances of randomly generated NPCs.
+
+## Animation Expansion
+Add the following features at this time.
+
+- Enables modding for animations using `SKILL_TURRET`.
+
+   Also enables WeaponCategory 22 and 23 for animals.
+
+- Enables modding to set custom aiming animations for crossbows.
+
+## Word Swap Expansion
+Provides features to add color codes used by the UI to Word Swap. It also fixes a bug where, in certain dialog structures, the conditions assigned to Word Swap could not correctly reference the intended targets.
+
+## Research Expansion
+
+## Special Combat Techniques
+
+## Ranged Weapon Expansion
+
+## Shopping Expansion
+
+## Combat Expansion
+
+## Change the block chance
+
+## Fix Damage Calculation
+
+## Fix Inventory::getEquippedArmour

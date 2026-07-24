@@ -5,9 +5,10 @@ Description of the bug fix feature.
 ## TOC
 
 - [Fix NPC faces](#fix-npc-faces)
-- [Fix hair display in the character editor](#fix-hair-display-in-the-character-editor)
+- [Fix character editor](#fix-character-editor)
 - [Fix portrait](#fix-portrait)
 - [Fix animation override](#fix-animation-override)
+- [Fix idle animation](#fix-idle-animation)
 - [Fix spawning of unique characters](#fix-spawning-of-unique-characters)
 - [Fix unloading of unique characters](#fix-unloading-of-unique-characters)
 - [Fix importing of unique prisoners](#fix-importing-of-unique-prisoners)
@@ -21,6 +22,7 @@ Description of the bug fix feature.
 - [Fix order of HP bar](#fix-order-of-hp-bar)
 - [Fix the injury calculation](#fix-the-injury-calculation)
 - [Fix the blood when spawning](#fix-the-blood-when-spawning)
+- [Fix Animal age](#fix-animal-age)
 - [Fix global damage multiplier for Crossbow](#fix-global-damage-multiplier-for-crossbow)
 - [Fix item becoming stolen goods from player bug](#fix-item-becoming-stolen-goods-from-player-bug)
 - [Fix housemates inventory refresh](#fix-housemates-inventory-refresh)
@@ -33,6 +35,9 @@ Description of the bug fix feature.
 - [Fix crossbow locker](#fix-crossbow-locker)
 - [Fix calculation of athletics effect](#fix-calculation-of-athletics-effect)
 - [Fix research and crafting queue sizes](#fix-research-and-crafting-queue-sizes)
+- [Fix peeler machine](#fix-peeler-machine)
+- [Fix UtilityT::getResourceFilePath](#fix-utilitytgetresourcefilepath)
+- [Fix item stealing checks in tasks](#fix-item-stealing-checks-in-tasks)
 - [Enable crash prevention](#enable-crash-prevention)
 
 
@@ -42,7 +47,7 @@ Fixed the following three issues related to NPC faces:
 * “num morph” does not function as a face pattern, and all values become 0
 * Shek's `shaved` setting does not work, causing horns to appear long
 
-## Fix hair display in the character editor
+## Fix character editor
 Fixed an issue where hair would be hidden in the character editor window when equipping headgear that doesn't hide hair.
 
 ## Fix portrait
@@ -52,6 +57,9 @@ Fixed the following two issues related to portraits.:
 
 ## Fix animation override
 Fixes an issue where animations can't be overridden correctly.
+
+## Fix idle animation
+Fixes an issue where the idle animation shakes while carrying a character.
 
 ## Fix spawning of unique characters
 Fixed an issue where unique characters couldn't reappear and went missing under the following conditions:
@@ -99,7 +107,7 @@ Fixed the following issue or counterintuitive behavior related to melee combat X
 The `exp gain multiplier` affects to lockpicking XP.
 
 ## Fix unarmed damage bonus
-The `Unarmed Damage Bonus` applies to Martial Arts.
+The `Unarmed Damage Bonus` affects martial arts damage.
 
 ## Fix stat name display
 Fixed an issue where the race bonuses and used skills in the Character Editor window didn't display polearms.
@@ -120,6 +128,9 @@ Change the maximum injury location for non-robots from absolute values to percen
 
 ## Fix the blood when spawning
 Fixed an issue where characters would spawn with their health not fully recovered.
+
+## Fix Animal age
+Fixes an issue where animals with an age of exactly 1.1 are displayed as `Adult` instead of `Elder`.
 
 ## Fix global damage multiplier for Crossbow
 Fixed an issue where the “global damage multiplier” significantly affected crossbows.
@@ -182,6 +193,15 @@ The queue height will now vary based on the screen height, not the font size.
 > [!NOTE]
 > It is disabled by default. It is recommended to enable it for environments with a 4K monitor or a font size less than 4.
 
+## Fix peeler machine
+Fixes an issue where characters could no longer be released from the peeler machine.
+
+## Fix UtilityT::getResourceFilePath
+Change the search path priority for `UtilityT::getResourceFilePath` to match that of the OGRE resource manager.
+
+## Fix item stealing checks in tasks
+Fixed an issue where characters assigned tasks such as crafting armor in town would steal items that had been dropped.
+
 ## Enable crash prevention
 Currently prevents the following crashes:
 
@@ -192,3 +212,5 @@ Currently prevents the following crashes:
   Enabling this function excludes distant town meshes from logging.
 
 - Removal of severed limbs
+
+- Prospecting with a character who has a negative Science skill

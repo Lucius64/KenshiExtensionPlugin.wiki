@@ -39,52 +39,31 @@ the `player involvement` of `WORLD_EVENT_STATE` works correctly.
 
 If the `player involvement` `WORLD_EVENT_STATE` is True, the imprisonment or death condition will only occur if the player is involved in the world state conditions.
 
-## Extension: Character Dismissal
+## Save reputation points
+The reputation value increased or decreased by the `DA_AFFECT_REPUTATION` of dialog will no longer be initialized when the game is restarted, allowing the DC_RELATIONS condition to be persisted.
+
+## Inventory Item Expansion
+Add the following settings to `CHARACTER`.
+
+ - armour blueprints
+ - backpack blueprints
+ - crossbow blueprints
+ - backpack inventory
+
+## Change the faction of a dismissed character
 The character belongs to the faction set in the `ex player faction` of `CONSTANTS`. It prioritizes entries below the list; if undefined, it defaults to Tech Hunter.
 
 > [!WARNING]
 > If a non-existent faction or a player’s faction is set, it becomes No-Faction.
 
-## Extension: Item Furnace
-Setting the `flags` of `BUILDING_FUNCTIONALITY` to 1 will apply the following settings to the furnace inventory:
-
-### Adjusting Inventory Size and Stack Count
-- `stackable bonus minimum` (Default is 10)
-- `stackable bonus mult` (Default is 1)
-- `storage size height` (Default is 7)
-- `storage size width` (Default is 12)
-
-### Limit storage items
-Like standard storage containers, you can restrict stored items using the `limit inventory` or `itemtype limit` of `BULDING`.
-
-### Change the base item for production volume
-In the `furnace ingredients` of `BUILDING_FUNCTIONALITY`, you can change the base item for production quantity to something other than iron.
-
-## Extension: Race Equipment Limits
-You can limit the races that can equip items using `races` and `races exclude` of `LIMB_REPLACEMENT`.
-
-> [!NOTE]
-> Weapons and crossbows will be supported eventually. (This will take time since we need to reimplement the inventory setup function.)
-
-## Extension: Bulk Limits
-You can adjust the range for each race and gender in the following `RACE` data fields. If not set, the global settings will be used.
+## Limit bulk
+You can adjust the range for each race and gender in the following `RACE` data fields. If `bulk override` is `False`, the global settings will be used.
 - `bulk max female`
 - `bulk min female`
 - `bulk max male`
 - `bulk min male`
 
-## Extension: Idle Stance
-The idle stances of randomly generated NPCs can be selected from the `idle stances` of `RACE`. val0 is relative probability.
-
-The `idle stances` of `FACTION` override the val0 of the `idle stances` of `RACE`.
-
-## Extension: Aim Animation
-You can change the aim animation by setting the `aim anim` of `CROSSBOW`.
-
-## Save reputation points
-The reputation value increased or decreased by the `DA_AFFECT_REPUTATION` of dialog will no longer be initialized when the game is restarted, allowing the DC_RELATIONS condition to be persisted.
-
-## Extension: Animal Armor
+## Animal Armor Slots
 The added slot is `ATTACH_BODY`. You can set initial equipment using the same method as for humans.
 
 > [!NOTE]
@@ -92,12 +71,7 @@ The added slot is `ATTACH_BODY`. You can set initial equipment using the same me
 > - `lbArmor`
 > - `armour`
 
-## Extension: Crafting item
-Setting the `weapon types` of `BUILDING_FUNCTIONALITY` restricts the weapons that can be crafted. Setting the `custom model` of `WEAPON` to True makes specifying `weapon types` of `BUILDING_FUNCTIONALITY` required.
-
-Setting the `limit weapon models` of `BUILDING_FUNCTIONALITY` to True restricts the model for critical success to the `weapon crafts` of `BUILDING_FUNCTIONALITY` model.
-
-## Extension: Weapon
+## Weapon Model Expansion
 You can set the following weapon stats modifiers for `MATERIAL_SPECS_WEAPON`.
 
 - `cut damage mod`
@@ -107,6 +81,10 @@ You can set the following weapon stats modifiers for `MATERIAL_SPECS_WEAPON`.
 - `blunt damage mod`
 
   Blunt damage multiplier. Values below 0 are invalid.
+
+- `pierce damage mod`
+
+  Pierce damage multiplier. Values below 0 are invalid.
 
 - `bleed damage mod`
 
@@ -123,3 +101,83 @@ You can set the following weapon stats modifiers for `MATERIAL_SPECS_WEAPON`.
 - `combat weight mod`
 
   Required Strength (calculated as `Blunt Damage * 40`) multiplier. Values below 0 are invalid.
+
+- `armour penetration mod`
+
+  Added to the armour penetration.
+
+- `race damage mod`
+
+  Race-specific damage multiplier.
+
+- `animal damage mod`
+
+  Animal damage multiplier. Values below 0 are invalid.
+
+- `human damage mod`
+
+  Human damage multiplier. Values below 0 are invalid.
+
+- `robot damage mod`
+
+  Robot damage multiplier. Values below 0 are invalid.
+
+## Armor Expansion
+You can adjust the crafting time for armor using `craft time mult`.
+
+Setting `weight override` to True overrides the armor's weight with `weight kg`.
+
+## Race Limiter Expansion
+You can limit the races that can equip items using `races` and `races exclude` of `LIMB_REPLACEMENT` and `WEAPON`, `CROSSBOW`.
+Additionally, you can configure race groups using `race groups include` and `race groups exclude`.
+
+## Item Furnace Expansion
+Setting the `flags` of `BUILDING_FUNCTIONALITY` to 1 will apply the following settings to the furnace inventory:
+
+### Adjusting Inventory Size and Stack Count
+- `stackable bonus minimum` (Default is 10)
+- `stackable bonus mult` (Default is 1)
+- `storage size height` (Default is 7)
+- `storage size width` (Default is 12)
+
+### Limit storage items
+Like standard storage containers, you can restrict stored items using the `limit inventory` or `itemtype limit` of `BULDING`.
+
+### Change the base item for production volume
+In the `furnace ingredients` of `BUILDING_FUNCTIONALITY`, you can change the base item for production quantity to something other than iron.
+
+## Item Crafting Expansion
+Setting the `weapon types` of `BUILDING_FUNCTIONALITY` restricts the weapons that can be crafted. Setting the `custom model` of `WEAPON` to True makes specifying `weapon types` of `BUILDING_FUNCTIONALITY` required.
+
+Setting the `limit weapon models` of `BUILDING_FUNCTIONALITY` to True restricts the model for critical success to the `weapon crafts` of `BUILDING_FUNCTIONALITY` model.
+
+## Idle stances of Races and Factions
+The idle stances of randomly generated NPCs can be selected from the `idle stances` of `RACE`. val0 is relative probability.
+
+The `idle stances` of `FACTION` override the val0 of the `idle stances` of `RACE`.
+
+## Animation Expansion
+You can change the aim animation by setting the `aim anim` of `CROSSBOW`.
+
+## Word Swap Expansion
+You can use the following color codes as word swaps.
+
+- `CLR_MAIN`
+- `CLR_SECONDARY`
+- `CLR_TITLE`
+- `CLR_BAD`
+- `CLR_BAD_BRIGHT`
+- `CLR_GOOD`
+- `CLR_GOOD_BRIGHT`
+- `CLR_GREYED`
+- `CLR_GREYED_BRIGHT`
+- `CLR_SPECIAL`
+
+## Research Expansion
+
+## Special Combat Techniques
+
+## Ranged Weapon Expansion
+
+## Shopping Expansion
+
