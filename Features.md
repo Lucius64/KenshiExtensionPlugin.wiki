@@ -164,8 +164,11 @@ Skill requirements and racial damage will now actually work.
 ## Shopping Expansion
 The daily wages for non-merchant units will now actually work.
 
+> [!NOTE]
+> To make room in their inventory, NPCs who start shopping will discard some of their items.
+
 ## Combat Expansion
-Characters (excluding animals) will try to dodge area-of-effect and ranged attacks.
+If a character is caught in an attack intended for someone other than themselves, they will attempt to dodge. They will also attempt to dodge when they are about to be hit by a ranged attack.
 
 ## Change the block chance
 Changing the formula for the block chance multiplier against martial arts attacks.
@@ -185,3 +188,8 @@ The following issues will be fixed:
 - When armor penetration is negative, the total damage reduction cap from equipment is set to 90%.
 
 ## Fix Inventory::getEquippedArmour
+Armor in belt slots will now be included in the following actions and events:
+- Removal of uniform tags upon hiring
+- Confiscation of equipment
+- Destruction of armor by the Peeler Machine
+- etc.
