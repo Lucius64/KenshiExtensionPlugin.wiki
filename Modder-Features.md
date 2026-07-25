@@ -176,8 +176,17 @@ You can use the following color codes as word swaps.
 ## Research Expansion
 
 ## Special Combat Techniques
+You can define special combat techniques by configuring the following settings in FCS.
+- Set `is special` for `COMBAT_TECHNIQUE` to True
+- Add `COMBAT_TECHNIQUE` to one of the following `combat techniques`:
+  - `ANIMAL_CHARACTER`
+  - `CHARACTER`
+  - `FACTION`
+  - `RACE`
+  - `WEAPON`
 
 ## Ranged Weapon Expansion
+
 
 ## Shopping Expansion
 

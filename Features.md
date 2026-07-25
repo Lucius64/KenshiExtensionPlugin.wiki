@@ -153,17 +153,35 @@ Add the following features at this time.
 Provides features to add color codes used by the UI to Word Swap. It also fixes a bug where, in certain dialog structures, the conditions assigned to Word Swap could not correctly reference the intended targets.
 
 ## Research Expansion
+Provides features to customize equipment blueprints. It also provides features to set equipment blueprints as research requirements and as research to be learned at the start.
 
 ## Special Combat Techniques
+Provides features to set specific combat techniques for each weapon, character, race, and faction.
 
 ## Ranged Weapon Expansion
+Skill requirements and racial damage will now actually work.
 
 ## Shopping Expansion
+The daily wages for non-merchant units will now actually work.
 
 ## Combat Expansion
+Characters (excluding animals) will try to dodge area-of-effect and ranged attacks.
 
 ## Change the block chance
+Changing the formula for the block chance multiplier against martial arts attacks.
+
+**Before**
+(`blocker's unarmed skill` - 0.75) / 0.35
+max: 1.1, min: 0.5
+
+**After**
+`blocker's unarmed skill` * 0.006 + 0.5
+max: 1.1, min: 0.5
 
 ## Fix Damage Calculation
+The following issues will be fixed:
+- Stun damage based on cut resistance efficiency is not displayed when `Show damage floaters` is set to `Full info` and blunt damage is less than 1.
+- Armor penetration does not affect stun damage based on cut resistance efficiency.
+- When armor penetration is negative, the total damage reduction cap from equipment is set to 90%.
 
 ## Fix Inventory::getEquippedArmour
