@@ -10,7 +10,7 @@ Install using the following steps:
 
 ## Install RE_Kenshi
 
-Install version 0.3.0 or later. Please follow the installer's instructions to complete the installation.
+Install version 0.3.4 or later. Please follow the installer's instructions to complete the installation.
 
 The RE_Kenshi installer can be downloaded from [Nexus Mods](https://www.nexusmods.com/kenshi/mods/847?tab=files) or [GitHub](https://github.com/BFrizzleFoShizzle/RE_Kenshi/releases).
 
